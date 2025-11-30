@@ -1,0 +1,12 @@
+[logger]
+level = "info"
+
+[client]
+showErrorDetails = true
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+port = 8501

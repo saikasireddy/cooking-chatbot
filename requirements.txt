@@ -1,0 +1,46 @@
+# Core Web Frameworks
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# LLM Integration
+google-generativeai>=0.3.0
+
+# Configuration & Environment
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.0
+pydantic>=2.0.0
+
+# Database & ORM
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Authentication & Security
+passlib[bcrypt]>=1.7.4
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.6
+email-validator>=2.1.0
+
+# Optimization
+pulp>=2.7.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Logging
+loguru>=0.7.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Development Tools
+black>=23.0.0
+flake8>=6.1.0
+mypy>=1.5.0
